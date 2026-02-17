@@ -1,0 +1,4 @@
+void printA(){
+
+printf("  A  ");
+}
